@@ -38,4 +38,4 @@ The complete, cleaned SQL script lives in a private repository, shared selective
 recruiters and hiring teams evaluating me. **Get in
 touch and I'll grant access**, reach me via the contact details on my LinkedIn/CV.
 
-*Ayu Asfihani . Master of Data Science, University of Melbourne . 22 July 2026*
+*Ayu Asfihani . Master of Data Science, University of Melbourne . July 2026*
